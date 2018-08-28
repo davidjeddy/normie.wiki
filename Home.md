@@ -1,0 +1,1 @@
+Welcome to the **Normie** wiki! **Normie** is a wrapper library that provides normalized function interfaces for the PHP standard library.
